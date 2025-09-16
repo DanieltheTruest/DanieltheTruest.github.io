@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Form</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+
+
+<body>
+    <header>
+        <nav>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="table.html">Table</a></li>
+              <li><a href="form.html">Form</a></li>
+              <li><a href="map.html">Map</a></li>
+            </ul>
+          </nav>
+    </header>
+
+
+<main>
+    <section>
+        <form>
+            <div>
+                <label for="email" class="title">Email:</label>
+                <input type="email" id="email" name ="email" required/>
+            </div>
+            <div class="radio-buttons">
+                <p>Please vote for your favorite out of the ones in the gallery! (Blue dragon sea slug not included)</p>
+                <input type="radio" name="creature" id="Casper" value="Casper">
+                <label for="Casper">Casper</label>
+                <input type="radio" name="creature" id="Sea Angel" value="Sea Angel">
+                <label for="Sea Angel">Sea Angel</label>
+                <input type="radio" name="creature" id="Oarfish" value="Oarfish">
+                <label for="Oarfish">Oarfish</label>
+                <input type="radio" name="creature" id="Giant Squid" value="Giant Squid">
+                <label for="Giant Squid">Giant Squid</label>
+            </div>
+            <div class="textentry">
+                <p> What creature do you want to see next? </p>
+                <label for="creature" class="title">Creature:</label>
+				<input type="text" id="creature" name="creature" />
+            </div>
+            <div>
+                <p>Freshwater or Saltwater?</p>
+                <select name="watertype">
+				    <option value="Saltwater">Saltwater</option>
+				    <option value="Saltwater">Saltwater</option>
+				    <option value="Saltwater">Saltwater >:)</option> <!--This is an Ocean website, not a lake.-->
+                </select>
+            </div>
+            <div class="submit">
+                <input type="submit" name="submit" value="Submit" />
+            </div>
+        </form>
+    </section>
+</main>
+<footer>
+
+    <p>Daniel Chen | Contact me at: dc3@andrew.cmu.edu</p>
+    
+ </footer>
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
